@@ -1,12 +1,14 @@
 Package: linktaxa
 Type: Package
 Title: Link two related but not necessarily identical species lists
-Version: 0.1-4
+Version: 0.1-5
 Date: 2026-12-29
 Author: Roland Kaiser
 Maintainer: Roland Kaiser <kardinal.eros@gmail.com>
 Depends: R (>= 3.0.1), stringdist, stringr
-Suggests: pbapply
+Imports: pbapply
+URL: https://github.com/kardinal-eros/linktaxa
+BugReports: https://github.com/kardinal-eros/linktaxa/issues
 Description: A package to link two related but not necessarily identical scientific species lists. The main function takes two character vectors of scientific taxon names and performs an exhaustive search for possible analogs. The package further provides tools to accommodate various tasks on species names.
 License: GPL (>= 2)
 Encoding: UTF-8

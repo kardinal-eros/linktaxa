@@ -6,3 +6,4 @@ importFrom("utils", "read.table", "setTxtProgressBar",
            "txtProgressBar", "write.table")
 
 importFrom("stringr", "str_trim")
+importFrom("pbapply", "pbsapply")
